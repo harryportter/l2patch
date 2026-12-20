@@ -1,14 +1,15 @@
 ﻿# RelativePath|Size|MD5
 system/armorgrp.dat|1146288|e732a216d312cf2817c6c72c405c2ed9
 system/etcitemgrp.dat|209072|59e962d9560efe10dfc1301a3dc672e2
-system/instantzonedata-k.dat|1456|e3aee0a838f5de5f04a2b0e28c50e472
+system/instantzonedata-k.dat|1456|f368be9c22de373e607c3a61378a6095
 system/itemname-k.dat|528432|b26eb3311074de0bae9ed93406040de4
 system/mobskillanimgrp.dat|141872|ffdc0809af6ae01cd5d20e3b595fa848
-system/npcgrp.dat|434480|4c34bab4da3898d11f512fd7a1d43d7c
+system/npcgrp.dat|435632|3b3b047875e3161cb6cce049a4c7a129
 system/npcname-e.dat|85552|8cdfc7faeb961cfd8454cc94370d5c66
-system/npcname-k.dat|84144|2d465d85c5e2a2173bff066cadcfc77a
+system/npcname-k.dat|84272|ea487349f4c95c3d7d1e68f76aff14c6
 system/optiondata_client-k.dat|175664|4988b0973b7ace3ece0556d44517ea07
 system/skillgrp.dat|368944|afa293a5a6b94232359cab3055d893ef
 system/SkillName-k.dat|766128|23859eff36e8a7c368560ba7aef35fdd
 system/sysstring-k.dat|21296|5f99c005988df90fd4ebcd0a91839654
 system/weapongrp.dat|363568|286728cd456b07de89e3739cc000c32e
+system/ZoneName-k.dat|8752|9cc39fcbf1aa9ff647943449d5686748
